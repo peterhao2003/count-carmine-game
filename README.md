@@ -8,4 +8,4 @@ A sword-fighting adventure across twenty-two sky islands, then the castle. It ru
 - Your progress is saved in your own browser, on your own device. Use the same browser to continue.
 - To move your progress to another browser or device, use the save code under Camp > Save.
 
-This repository holds only the game page (`index.html`), version 1.6.2.
+This repository holds only the game page (`index.html`), version 1.7.0 Beta 1.
